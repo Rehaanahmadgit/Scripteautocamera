@@ -1,0 +1,2 @@
+# Scripteautocamera
+Script auto canera
